@@ -1,0 +1,4 @@
+# Root Vault approach v0.1
+Independent access routes: parish/records -> Aldren permission and directions -> exterior; community history -> lawful referral (unwritten); commercial route -> independent documentary lead (unwritten).
+Exterior -> inspect carving / ask custody / leave. Locked door remains closed. No automatic key or forced ability. Future access requires authored custody, authorization or consequential alternative, safety and timeline checks. Preserve discovery history, no Original Debt revelation at exterior.
+Related network: Tobin verified correspondence -> earlier relationships; Grove personal remembrance -> later conditional callbacks; faction evidence -> voluntary disclosure only. No cataclysm activation.
