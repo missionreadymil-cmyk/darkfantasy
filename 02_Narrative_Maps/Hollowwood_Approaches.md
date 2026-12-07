@@ -1,0 +1,6 @@
+# Hollowwood approaches v0.1
+Archive route: Hallow discrepancy -> explicit reference acceptance -> independent corroboration still unwritten -> parish access.
+Witness route: vendor -> Martin -> unidentified traveler claim -> corroboration still unwritten.
+Commercial route: Victor conditional forwarding office claim -> Pell and Sons inquiry unwritten -> timber connection verification unwritten.
+Livelihood route: Elin work contact -> timber wagon introduction -> explicit terms/acceptance unwritten -> independent travel motivation; no forced investigation.
+These routes may cross only via authored evidence, access and schedule gates. Travel opportunity is not proof of mystery. Nonaligned Solo travel can arise from livelihood, then discover local anomaly independently; chapter II exit gate must accommodate that route rather than require prior supernatural suspicion. Proposed clarification, not implemented. All paths preserve promises, money, injuries, knowledge and relationships. No cataclysm triggers.
