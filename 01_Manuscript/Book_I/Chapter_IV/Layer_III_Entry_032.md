@@ -3,7 +3,7 @@ Entry 032 draft anchor prose. Provisional chapter mapping. Marked text only read
 
 ## L3-SER-ORDER-SEALED-001
 POV: Seraphine
-Entry: Morgana scoped clarification pending; actual verified answer returned; Seraphine consents to read it; authority and provenance documented before scene enabled.
+Entry: Morgana scoped clarification pending; actual verified answer returned; Seraphine consents to read it; authority and provenance documented before scene enabled; childhood bench/boots memory is retained and compatible with prior authored history, otherwise alternate passage required.
 Exit: Witnesses an authenticated instruction explicitly directing non-disclosure of a category of corrections; does not prove what the underlying corrections contain. Choice seek independent verification / retain private knowledge / withdraw.
 Blocker: Draft anchor; exact issuing office/identifier and acquisition route unresolved.
 <!-- PROSE -->

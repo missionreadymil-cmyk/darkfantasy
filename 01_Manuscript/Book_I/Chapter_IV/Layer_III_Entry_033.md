@@ -3,7 +3,7 @@ Draft v1.0. Marked prose only reader-facing. All dependencies must be fulfilled 
 
 ## L3-SER-ORDER-SEALED-A-001
 POV: Seraphine
-Entry: Read authenticated instruction with permitted verification; independently reaches public reference office with lawful access.
+Entry: Read authenticated instruction with permitted verification; independently reaches public reference office with lawful access; Nellin's record and name actually known in retained memory (generic non-Nellin variant still needed).
 Exit: Second source confirms instruction exists and applies to recorded category; not proof of a specific person's alteration. No personal records obtained.
 <!-- PROSE -->
 The second copy had a different stain on it.
@@ -31,7 +31,7 @@ She left the building with something more useful than certainty: a fact she coul
 
 ## L3-LUC-UNBOUND-WITNESS-B-001
 POV: Lucien
-Entry: Source showed contradictory documents and prohibits removal; chooses respect and no disclosure.
+Entry: Source showed contradictory documents and prohibits removal; chooses respect and no disclosure; previously ordered own drink and sufficient funds for single settlement at established price.
 Exit: Retains private observations, no copies, no named source or public allegations. Other routes remain open.
 <!-- PROSE -->
 The woman reached for the pages.

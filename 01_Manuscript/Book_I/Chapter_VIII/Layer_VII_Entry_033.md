@@ -103,7 +103,7 @@ So did the world.
 
 ## L7-PRICE-PROMISE-LUC-001
 POV: Lucien
-Entry: Actual resolved outcome with specific irreversible major sacrifice already authored; Lucien alive; no presumption Seraphine died; accessible quiet public setting.
+Entry: Actual resolved outcome with specific irreversible major sacrifice already authored; Lucien alive; no presumption Seraphine died; accessible quiet public setting and hot drink actually purchased once at valid price.
 Exit: Draft Price of Promise perspective, grief and continuation without undoing loss; no resurrection.
 <!-- PROSE -->
 Lucien had bought a cup of something hot from a stall.

@@ -160,7 +160,7 @@ The decision belonged to the people in the room, and even then it belonged to th
 
 ## L5-DUAL-LAST-EVENING-001
 POV: Dual
-Entry: Both alive and present, freely choose shared evening, established affectionate relationship; no injury/absence contradiction; no purchase assumed.
+Entry: Both alive and present, freely choose shared evening, established affectionate relationship and both retain memory of a prior disagreement; no injury/absence contradiction; no purchase assumed.
 Exit: Optional personal dialogue; each chooses whether to express commitment or retain privacy. No promise forced; no intervention selection.
 Blocker: Other relationship and absence variants pending.
 <!-- PROSE -->
