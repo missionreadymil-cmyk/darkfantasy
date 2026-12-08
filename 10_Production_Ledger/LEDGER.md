@@ -25,3 +25,6 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 ## Entry 033 — Alternative routes across Layers III–VII
 - 19 draft scenes / 2747 marked-prose words. Layer III: 3 / 469; Layer IV: 3 / 537; Layer V: 4 / 540; Layer VI: 5 / 681; Layer VII: 4 / 520.
 - 17/17 proposed decision truth-table checks passed; not runtime QA. No execution or canon approval. Global dedup, historical recovery, full causal paths, assets and release gates outstanding.
+
+## Entry 034 — Independent events and connective branches
+- 16 draft scenes / 2799 marked-prose words (III 2126, IV 673). See Entry 034 map and registry. No completion, assets or runtime claimed; global deduplication and historical migration pending.
