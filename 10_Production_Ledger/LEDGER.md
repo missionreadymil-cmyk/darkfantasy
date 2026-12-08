@@ -14,3 +14,6 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 
 ## Entry 030
 - 19 draft scene records; 2723 marked-prose words (III 1553, IV 1170). See map and continuity registry. Counts are batch-only; global uniqueness and historical recovery pending. Runtime, assets, chapter completion not claimed.
+
+## Entry 031
+- 18 draft scene records; 2469 marked-prose words (III 1598, IV 871). Return bridge authored. See map and registry. Counts batch-only; cumulative uniqueness and historical migration pending; no runtime or assets claimed.
