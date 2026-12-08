@@ -1,0 +1,9 @@
+# Entry 029 — Branch map v1.0
+Draft design, no runtime implementation. Existing gates remain binding.
+III: Lucien independent public salvage encounter -> ask ruins / trade / leave. Ruins gives testimony and public parish referral only. No prior Seraphine knowledge, no automatic Root Vault identification, no key. Later corroboration and separate safe access required. Trade and leave remain legitimate independent routes.
+III: Seraphine inspection receipt + elapsed processing + inspector available -> pending authority response -> voluntarily register existing verified contact address or return later. No invented residence, forced wait, payment, approval or notification. Public approach assessment separate from chamber access.
+III: Solo Mara refusal -> respect boundary and ordinary conversation; no inquiry promise, no automatic supper purchase. Other prior alternatives preserved.
+IV: Seraphine public counter referral -> consult index -> review eligibility reference / clarification referral / leave. Refusal and certified packet branches remain separate. Public procedure not specific instruction; review applicant status unresolved.
+IV: Lucien Ruth permission A only -> district public register -> copy candidate docket / ask minutes location / leave. No unique match without further corroboration, no attendance proof. Ruth's name and testimony not disclosed. B/C prior branches retain independent public options only when independently sourced; this batch does not grant them.
+IV: Optional Dual discussion when Lucien holds restriction and chooses to share existence of restriction, Seraphine agrees to listen. No compelled disclosure or automatic decision; separate histories and pause on disconnect. Future permitted-evidence dialogue remains to be authored.
+No mandatory progression or cataclysm trigger. Chapter V evidence gate not satisfied by these leads. No changes to endings. Novel adaptations can select compatible routes later.

@@ -7,3 +7,7 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 - 15 newly authored reader-facing scene records, 1913 marked-prose words (Chapter III 1164, Chapter IV 749).
 - Counts are for this draft batch only, excluding metadata. Global unique total remains unverified; historical prose migration and cross-entry deduplication outstanding. Private design notes not included.
 - See 03_Continuity/Entry_028.md and 02_Narrative_Maps/Entry_028.md for permanent IDs, gates, dependencies, open alternatives, and review status. No runtime or asset completion claimed.
+
+## Entry 029
+- 17 draft scene records; 2233 marked-prose words (III 1096, IV 1137).
+- See 02_Narrative_Maps/Entry_029.md and 03_Continuity/Entry_029.md. Counts apply only to new batch; global deduplication and historical migration unresolved. No runtime, assets or chapter completion claimed.
