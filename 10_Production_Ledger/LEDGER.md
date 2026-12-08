@@ -17,3 +17,7 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 
 ## Entry 031
 - 18 draft scene records; 2469 marked-prose words (III 1598, IV 871). Return bridge authored. See map and registry. Counts batch-only; cumulative uniqueness and historical migration pending; no runtime or assets claimed.
+
+## Entry 032 — Layers III–VII
+- 20 draft anchor scenes, 4216 marked prose words. Layer III: 4 scenes / 998 words; Layer IV: 4 scenes / 939 words; Layer V: 4 scenes / 835 words; Layer VI: 4 scenes / 710 words; Layer VII: 4 scenes / 734 words.
+- Five-layer architecture expanded; chapter mapping provisional. See map and registry. No layer declared complete, no new canon approvals, runtime implementation or assets. Earlier prose migration and global dedup remain open.
