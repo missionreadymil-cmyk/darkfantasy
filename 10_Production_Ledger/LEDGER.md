@@ -21,3 +21,7 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 ## Entry 032 — Layers III–VII
 - 20 draft anchor scenes, 4216 marked prose words. Layer III: 4 scenes / 998 words; Layer IV: 4 scenes / 939 words; Layer V: 4 scenes / 835 words; Layer VI: 4 scenes / 710 words; Layer VII: 4 scenes / 734 words.
 - Five-layer architecture expanded; chapter mapping provisional. See map and registry. No layer declared complete, no new canon approvals, runtime implementation or assets. Earlier prose migration and global dedup remain open.
+
+## Entry 033 — Alternative routes across Layers III–VII
+- 19 draft scenes / 2747 marked-prose words. Layer III: 3 / 469; Layer IV: 3 / 537; Layer V: 4 / 540; Layer VI: 5 / 681; Layer VII: 4 / 520.
+- 17/17 proposed decision truth-table checks passed; not runtime QA. No execution or canon approval. Global dedup, historical recovery, full causal paths, assets and release gates outstanding.
