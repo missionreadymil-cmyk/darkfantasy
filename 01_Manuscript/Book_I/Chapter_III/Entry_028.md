@@ -1,7 +1,7 @@
 # Entry 028 — What the ground will bear
 Draft v1.0. Only text between PROSE markers is reader-facing; conditions are design metadata.
 
-## S3-SER-ROOT-INSP-001
+## S3-SER-ROOT-SURVEY-OFFICE-001
 POV: Seraphine
 Entry: Seraphine has copied the public survey reference; current district inspector available during office hours; voluntarily seeks advice.
 Exit: Inspector Iven Holt introduced provisionally; learns upper approach is unsafe pending inspection; chooses request supervised survey / ask public maintenance records / withdraw. No access.
@@ -51,7 +51,7 @@ She almost smiled.
 “Permission to inspect the property. Somebody to pay for a day's work. Weather that doesn't turn the slope into soup.” He tapped the book. “I can tell you how to ask. I can't promise what the answer will be.”
 <!-- END PROSE -->
 
-## S3-SER-ROOT-INSP-A-001
+## S3-SER-ROOT-SURVEY-REQ-001
 POV: Seraphine
 Entry: Requests supervised survey after inspector explains prerequisites; inspector agrees to log request, no authority to approve property entry.
 Exit: Request filed; acknowledgement only; NPC permission/weather/payment unresolved. No fee or obligation accepted yet. Future follow-up must be authored.
@@ -89,7 +89,7 @@ He tore a small receipt from the bottom of the sheet and handed it to her.
 For once, she left an office with precisely what she had asked for, and nothing that could reasonably be mistaken for more.
 <!-- END PROSE -->
 
-## S3-SER-ROOT-INSP-B-001
+## S3-SER-ROOT-SURVEY-INDEX-001
 POV: Seraphine
 Entry: Asks for public maintenance records instead; inspector locates a public index.
 Exit: Witnesses unassigned repair entry (no date until timeline reconciliation); copies index reference with permission; optional referral to accounts desk, not evidence of concealment.
@@ -117,7 +117,7 @@ He allowed her to copy the reference. She was careful to reproduce the blank col
 It bothered her more than an obviously false answer would have done. A lie at least offered the comfort of an intention. An empty space could mean almost anything.
 <!-- END PROSE -->
 
-## S3-SER-ROOT-INSP-C-001
+## S3-SER-ROOT-SURVEY-LEAVE-001
 POV: Seraphine
 Entry: Chooses to withdraw from inspector conversation.
 Exit: Leaves without filing or acquiring maintenance reference; survey reference and previous discoveries preserved.

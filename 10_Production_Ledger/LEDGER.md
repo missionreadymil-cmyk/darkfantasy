@@ -28,3 +28,9 @@ Record schema: scene_id, version, chapter, layer, section, perspective, entry_co
 
 ## Entry 034 — Independent events and connective branches
 - 16 draft scenes / 2799 marked-prose words (III 2126, IV 673). See Entry 034 map and registry. No completion, assets or runtime claimed; global deduplication and historical migration pending.
+
+
+## Entry 035 — Preservation, continuity and connective prose
+- Recovered 42 original draft scene records (including two private NPC timeline records) from 028–030; six manuscript files, three continuity files and old ledger preserved byte-for-byte. They are recovered, not newly written or counted here as verified unique words. Newer replacement text remains, with collision-free survey IDs. See 11_Development_Archive/Entry_028_030_Recovery.md.
+- 8 additional draft scene records / 2058 marked-prose words after count from actual text; separate from recovery. Chapter III 1680 words; IV 378 words. See Entry 035 map and registry.
+- Entry 031 and 034 prose counters refreshed in their continuity files after targeted fixes. Historical batch figures above are retained as historical reported counts, not additive growth claims. Global unique reader-facing total unverified; prior user-facing 34,544 estimate withdrawn because older files had been replaced and metadata/duplicates had not been audited. Entries 001–012 still need full prose recovery. No runtime, layer completion, assets, release or new canon approval claimed.

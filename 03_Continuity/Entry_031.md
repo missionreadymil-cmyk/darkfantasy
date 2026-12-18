@@ -16,9 +16,9 @@ Version 1.0. Prose delimited by PROSE markers. All scenes drafts; assets and lay
 | S4-SOL-FORG-BOARD-001 | IV | Solo | 163 |
 | S4-SOL-FORG-BOARD-LETTER-001 | IV | Solo | 202 |
 | S4-SOL-FORG-BOARD-COAL-001 | IV | Solo | 117 |
-| S4-SOL-FORG-BOARD-LEAVE-001 | IV | Solo | 53 |
+| S4-SOL-FORG-BOARD-LEAVE-001 | IV | Solo | 54 |
 | S4-DUAL-BRIAR-DISCLOSE-001 | IV | Dual | 181 |
 | S3-SER-BRIAR-PRIV-SCOPE-001 | III | Seraphine | 113 |
 | S3-SER-BRIAR-PRIV-SCOPE-B-001 | III | Seraphine | 42 |
-Total 2469 new marked-prose words across 18 records; III 1598, IV 871.
-Continuity: Peter recognizes Nellin after witnessed denial, not proof of why. His future interview remains separate. Permission variants mutually exclusive; disclosure has no identity leakage by design. Mill sound not assigned to a supernatural source; worker independent. Grove reunion requires authored NPC return state; letter/coal requests require availability and consent, no assumed capability. Return bridge resolves the previously missing authored path from Entry 030, not runtime-tested. Candidate docket stays tentative. New Clara, board requests, mill worker, bell event and coat return timing provisional; global name/timeline/location audit pending. No duplicate whole prose within this batch; cross-entry dedup and historical migration remain pending. Chapter V gate not satisfied merely by these events. No deployment or release.
+Recount v1.1 using marked prose only (words with apostrophes or hyphen compounds counted as one): 2470 words / 18 records; III 1598, IV 872. Batch-only, not verified globally unique.
+Continuity: Peter recognizes Nellin after witnessed denial, not proof of why. His future interview remains separate. Permission variants mutually exclusive; disclosure has no identity leakage by design. Mill sound not assigned to a supernatural source; worker independent. Grove reunion requires authored NPC return state; letter/coal requests require availability and consent, no assumed capability. Return bridge resolves the previously missing authored path from Entry 030, not runtime-tested. Candidate docket stays tentative. Etta (renamed from draft board NPC Clara to distinguish from Clara Moss), board requests, mill worker, bell event and coat return timing provisional; global name/timeline/location audit pending. No duplicate whole prose within this batch; cross-entry dedup and historical migration remain pending. Chapter V gate not satisfied merely by these events. No deployment or release.

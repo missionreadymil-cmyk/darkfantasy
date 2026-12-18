@@ -222,7 +222,7 @@ Seraphine stopped before it.
 
 Beyond the cloth, the slope looked different. Roots that had disappeared into the earth were hanging free, and a slab of stone lay on its side in the mud. The rain had washed the face of it clean.
 
-Holt stood beside a man with a measuring staff.
+The district inspector, Iven Holt, stood beside a man with a measuring staff. His name and office were written on the assessment notice fixed to the post.
 
 “Before you ask,” he said, “I'm authorized to assess the public path. Not the chamber.”
 
@@ -232,7 +232,7 @@ Holt stood beside a man with a measuring staff.
 
 She looked past him at the slab.
 
-There were lines cut into the surface. Not the three intertwined lines she had seen on the door, if indeed they were the same mark; she could not make out their full arrangement from where she stood. They were partly obscured by a lump of earth and a root that had been torn out with the stone.
+There were lines cut into the surface, partly obscured by a lump of earth and a root that had been torn out with the stone. She could not make out their full arrangement from where she stood.
 
 “Was that part of the wall?”
 
@@ -244,9 +244,9 @@ There were lines cut into the surface. Not the three intertwined lines she had s
 
 She looked at the path.
 
-The little bridge in Holt's office came to mind. A thing made of carefully fitted pieces that could stand until one piece stopped doing what it was meant to do.
+One of the exposed roots held a stone the size of her head. It trembled when the wind caught the branches above it.
 
-She found the comparison rather less amusing when the pieces were large enough to crush someone.
+She took half a step back from the cloth.
 
 “What's going to happen to the stone?”
 
@@ -264,7 +264,7 @@ She waited.
 
 “It might.”
 
-“And it might have absolutely nothing to do with your chamber.”
+“And it might have absolutely nothing to do with the old chamber.”
 
 “Yes.”
 

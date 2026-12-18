@@ -3,10 +3,10 @@ Version 1.0, 2026-12-07. Authored draft. All asset links unassigned (no assets c
 
 | Scene ID | Chapter | Perspective | Prose words | Status |
 |---|---|---|---:|---|
-| S3-SER-ROOT-INSP-001 | III | Seraphine | 312 | Draft; text continuity reviewed |
-| S3-SER-ROOT-INSP-A-001 | III | Seraphine | 155 | Draft; text continuity reviewed |
-| S3-SER-ROOT-INSP-B-001 | III | Seraphine | 141 | Draft; text continuity reviewed |
-| S3-SER-ROOT-INSP-C-001 | III | Seraphine | 60 | Draft; text continuity reviewed |
+| S3-SER-ROOT-SURVEY-OFFICE-001 | III | Seraphine | 312 | Draft; text continuity reviewed |
+| S3-SER-ROOT-SURVEY-REQ-001 | III | Seraphine | 155 | Draft; text continuity reviewed |
+| S3-SER-ROOT-SURVEY-INDEX-001 | III | Seraphine | 141 | Draft; text continuity reviewed |
+| S3-SER-ROOT-SURVEY-LEAVE-001 | III | Seraphine | 60 | Draft; text continuity reviewed |
 | S3-SOL-BRIAR-RAIN-B-001 | III | Solo | 78 | Draft; text continuity reviewed |
 | S3-SOL-BRIAR-DIST-C-001 | III | Solo | 234 | Draft; text continuity reviewed |
 | S3-SOL-BRIAR-DIST-C1-001 | III | Solo | 76 | Draft; text continuity reviewed |

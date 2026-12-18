@@ -111,7 +111,7 @@ Neither was an excuse to forget the other.
 
 ## L3-DUAL-MILL-CHANGE-001
 POV: Dual
-Entry: Both in same Dual world, at least one has directly witnessed mill incident or aftermath and actually discloses permitted public facts; both choose to meet at safe public village location; no assumed shared participation.
+Entry: Both in same Dual world, at least one has directly witnessed mill incident or aftermath and actually discloses permitted public facts; both choose to meet at safe public village location; actual grain delivery failed and driver is present; no assumed shared participation.
 Exit: Shared public knowledge only of closure and supply disruption as actually disclosed; each may choose help community, pursue independent investigation, or leave. No new link to Veil.
 <!-- PROSE -->
 The cart outside the bakery had arrived empty.
@@ -126,7 +126,7 @@ Seraphine watched the baker speak to the driver.
 
 They stood aside while the driver turned the cart around.
 
-There were people who would have to spend more money on bread, people who would have to travel farther to have grain milled, and people who would have to work on a wall before any of it became ordinary again.
+People would have to travel farther to have grain milled, and somebody would have to work on a wall before any of it became ordinary again. What that meant for the price of bread was another question. No one here had announced a new price.
 
 Lucien looked towards the street.
 

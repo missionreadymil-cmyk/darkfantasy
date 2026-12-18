@@ -96,7 +96,7 @@ Exit: Helps compose letter to adult son at her direction; no address learned unl
 <!-- PROSE -->
 She introduced herself only after you had agreed to help.
 
-“Clara,” she said. “Just Clara will do.”
+“Etta,” she said. “Just Etta will do.”
 
 There was a table beside the window of the community hall, and she asked if you could sit there. She brought paper and a pen from her bag.
 
@@ -164,7 +164,7 @@ Exit: Leaves freely. NPC needs remain independent; no punitive penalty or frozen
 <!-- PROSE -->
 You left the board as you had found it.
 
-Behind you Clara was reading her notice again. Someone else stopped beside her and asked about the drawing of the chicken.
+Behind you the woman was reading her notice again. Someone else stopped beside her and asked about the drawing of the chicken.
 
 The community hall was still open. The street beyond it was full of people with places to be.
 
@@ -173,7 +173,7 @@ You chose your own direction.
 
 ## S4-DUAL-BRIAR-DISCLOSE-001
 POV: Dual
-Entry: Both mutually agree to evidence conversation; Seraphine actually witnessed Peter denial and later recognition; Nellin has explicitly permitted anonymized disclosure of these observations (future consent node needed); Seraphine chooses disclosure; Lucien listens.
+Entry: Both mutually agree to evidence conversation; Seraphine actually witnessed Peter denial and later recognition; Nellin has explicitly permitted anonymized disclosure of these observations via S3-SER-BRIAR-PRIV-SCOPE-001; Seraphine chooses disclosure; Lucien listens.
 Exit: Lucien knows anonymized reported observations only; Seraphine retains firsthand status. No names, address or motive shared. Optional interpretation disagreement.
 <!-- PROSE -->
 “The same man,” Seraphine said. “The same woman. One day he asked if they'd ever met. Another day he knew her well enough to use a name that wasn't quite her name.”
